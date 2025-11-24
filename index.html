@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meu Site de Livros</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f4; }
+    header { text-align: center; padding: 10px; background: #333; color: white; }
+    .livro { background: white; margin: 15px 0; padding: 10px; border-radius: 6px; box-shadow: 0 0 5px #999; display: flex; }
+    .capa { max-width: 120px; margin-right: 15px;}
+    .capa img { max-width: 100%; height: auto; border-radius: 4px; }
+    .detalhes { flex: 1; }
+    .titulo { font-size: 1.2em; font-weight: bold; margin-bottom: 6px; }
+    .autor { color: #555; margin-bottom: 10px; }
+    a { color: #0066cc; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Meu Site de Livros</h1>
+    <p>Seus livros favoritos listados aqui.</p>
+  </header>
+
+  <section class="livro">
+    <div class="capa">
+      <img src="https://upload.wikimedia.org/wikipedia/pt/8/8d/O_hobbit_capa.jpg" alt="Capa O Hobbit" />
+    </div>
+    <div class="detalhes">
+      <div class="titulo">O Hobbit</div>
+      <div class="autor">J.R.R. Tolkien</div>
+      <p>Uma aventura fantástica antes da saga do Senhor dos Anéis. Bilbo Bolseiro embarca em uma jornada para recuperar um tesouro guardado por um dragão.</p>
+      <a href="https://pt.wikipedia.org/wiki/O_Hobbit" target="_blank">Saiba mais</a>
+    </div>
+  </section>
+
+  <section class="livro">
+    <div class="capa">
+      <img src="https://images-na.ssl-images-amazon.com/images/I/51DNaiWfllL._SX324_BO1,204,203,200_.jpg" alt="Capa 1984" />
+    </div>
+    <div class="detalhes">
+      <div class="titulo">1984</div>
+      <div class="autor">George Orwell</div>
+      <p>Um romance distópico que discute vigilância, controle e a luta pela liberdade em um regime totalitário.</p>
+      <a href="https://pt.wikipedia.org/wiki/1984_(romance)" target="_blank">Saiba mais</a>
+    </div>
+  </section>
+
+</body>
+</html>
